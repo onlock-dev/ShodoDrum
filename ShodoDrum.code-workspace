@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "name": "ShodoDrum",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.associations": {
+      "*.pbxproj": "xml"
+    }
+  }
+}

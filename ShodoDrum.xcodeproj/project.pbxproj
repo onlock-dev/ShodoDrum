@@ -1,0 +1,303 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		aa1000000000000000000002 /* ShodoDrumApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = aa1000000000000000000001 /* ShodoDrumApp.swift */; };
+		aa1000000000000000000004 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = aa1000000000000000000003 /* ContentView.swift */; };
+		aa1000000000000000000006 /* DrumGrooveboxModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = aa1000000000000000000005 /* DrumGrooveboxModels.swift */; };
+		aa1000000000000000000008 /* DrumGrooveboxState.swift in Sources */ = {isa = PBXBuildFile; fileRef = aa1000000000000000000007 /* DrumGrooveboxState.swift */; };
+		aa100000000000000000000a /* DrumGrooveboxAudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = aa1000000000000000000009 /* DrumGrooveboxAudioEngine.swift */; };
+		aa100000000000000000000c /* WashiPaperBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = aa100000000000000000000b /* WashiPaperBackground.swift */; };
+		aa100000000000000000000e /* LuminesPlayheadOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = aa100000000000000000000d /* LuminesPlayheadOverlay.swift */; };
+		aa1000000000000000000010 /* InkStrokeCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = aa100000000000000000000f /* InkStrokeCanvas.swift */; };
+		aa1000000000000000000012 /* DrumGrooveboxSequencerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = aa1000000000000000000011 /* DrumGrooveboxSequencerView.swift */; };
+		aa1000000000000000000014 /* InstrumentPaintingDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = aa1000000000000000000013 /* InstrumentPaintingDetailView.swift */; };
+		aa1000000000000000000016 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = aa1000000000000000000015 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		aa1000000000000000000001 /* ShodoDrumApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShodoDrumApp.swift; sourceTree = "<group>"; };
+		aa1000000000000000000003 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		aa1000000000000000000005 /* DrumGrooveboxModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrumGrooveboxModels.swift; sourceTree = "<group>"; };
+		aa1000000000000000000007 /* DrumGrooveboxState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrumGrooveboxState.swift; sourceTree = "<group>"; };
+		aa1000000000000000000009 /* DrumGrooveboxAudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrumGrooveboxAudioEngine.swift; sourceTree = "<group>"; };
+		aa100000000000000000000b /* WashiPaperBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WashiPaperBackground.swift; sourceTree = "<group>"; };
+		aa100000000000000000000d /* LuminesPlayheadOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LuminesPlayheadOverlay.swift; sourceTree = "<group>"; };
+		aa100000000000000000000f /* InkStrokeCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InkStrokeCanvas.swift; sourceTree = "<group>"; };
+		aa1000000000000000000011 /* DrumGrooveboxSequencerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrumGrooveboxSequencerView.swift; sourceTree = "<group>"; };
+		aa1000000000000000000013 /* InstrumentPaintingDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstrumentPaintingDetailView.swift; sourceTree = "<group>"; };
+		aa1000000000000000000015 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		aa1000000000000000000017 /* ShodoDrum.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShodoDrum.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		aa1000000000000000000021 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		aa1000000000000000000026 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				aa1000000000000000000015 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		aa1000000000000000000025 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				aa1000000000000000000017 /* ShodoDrum.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		aa1000000000000000000024 /* ShodoDrum */ = {
+			isa = PBXGroup;
+			children = (
+				aa1000000000000000000001 /* ShodoDrumApp.swift */,
+				aa1000000000000000000003 /* ContentView.swift */,
+				aa1000000000000000000005 /* DrumGrooveboxModels.swift */,
+				aa1000000000000000000007 /* DrumGrooveboxState.swift */,
+				aa1000000000000000000009 /* DrumGrooveboxAudioEngine.swift */,
+				aa1000000000000000000011 /* DrumGrooveboxSequencerView.swift */,
+				aa1000000000000000000013 /* InstrumentPaintingDetailView.swift */,
+				aa100000000000000000000f /* InkStrokeCanvas.swift */,
+				aa100000000000000000000d /* LuminesPlayheadOverlay.swift */,
+				aa100000000000000000000b /* WashiPaperBackground.swift */,
+				aa1000000000000000000026 /* Resources */,
+			);
+			path = ShodoDrum;
+			sourceTree = "<group>";
+		};
+		aa1000000000000000000023 = {
+			isa = PBXGroup;
+			children = (
+				aa1000000000000000000024 /* ShodoDrum */,
+				aa1000000000000000000025 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		aa1000000000000000000018 /* ShodoDrum */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = aa100000000000000000001a /* Build configuration list for PBXNativeTarget "ShodoDrum" */;
+			buildPhases = (
+				aa1000000000000000000020 /* Sources */,
+				aa1000000000000000000021 /* Frameworks */,
+				aa1000000000000000000022 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ShodoDrum;
+			productName = ShodoDrum;
+			productReference = aa1000000000000000000017 /* ShodoDrum.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		aa1000000000000000000019 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					aa1000000000000000000018 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = aa100000000000000000001b /* Build configuration list for PBXProject "ShodoDrum" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = aa1000000000000000000023;
+			productRefGroup = aa1000000000000000000025 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				aa1000000000000000000018 /* ShodoDrum */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		aa1000000000000000000022 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				aa1000000000000000000016 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		aa1000000000000000000020 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				aa1000000000000000000002 /* ShodoDrumApp.swift in Sources */,
+				aa1000000000000000000004 /* ContentView.swift in Sources */,
+				aa1000000000000000000006 /* DrumGrooveboxModels.swift in Sources */,
+				aa1000000000000000000008 /* DrumGrooveboxState.swift in Sources */,
+				aa100000000000000000000a /* DrumGrooveboxAudioEngine.swift in Sources */,
+				aa100000000000000000000c /* WashiPaperBackground.swift in Sources */,
+				aa100000000000000000000e /* LuminesPlayheadOverlay.swift in Sources */,
+				aa1000000000000000000010 /* InkStrokeCanvas.swift in Sources */,
+				aa1000000000000000000012 /* DrumGrooveboxSequencerView.swift in Sources */,
+				aa1000000000000000000014 /* InstrumentPaintingDetailView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		aa100000000000000000001c /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = V5LSYDDBP5;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		aa100000000000000000001e /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = ShodoDrum;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shododrum.ShodoDrum;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		aa100000000000000000001f /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = ShodoDrum;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shododrum.ShodoDrum;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		aa100000000000000000001d /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = V5LSYDDBP5;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		aa100000000000000000001a /* Build configuration list for PBXNativeTarget "ShodoDrum" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				aa100000000000000000001e /* Debug */,
+				aa100000000000000000001f /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		aa100000000000000000001b /* Build configuration list for PBXProject "ShodoDrum" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				aa100000000000000000001c /* Debug */,
+				aa100000000000000000001d /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = aa1000000000000000000019 /* Project object */;
+}
